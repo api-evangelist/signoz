@@ -1,4 +1,4 @@
-# SigNoz (signoz)
+# SigNoz
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,84 +66,239 @@
 
 SigNoz is an open source observability platform with logs, traces, and metrics in a single pane, built natively on OpenTelemetry. It is a full-stack open-source APM and observability tool that serves as an open-source alternative to DataDog, NewRelic, and other proprietary monitoring solutions. SigNoz provides distributed tracing, log management, infrastructure monitoring, and alerting capabilities unified under a single interface.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/signoz/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/signoz/refs/heads/main/apis.yml)
+**Areas:** APM · Alerting · Cloud Monitoring · Dashboards · Distributed Tracing · Infrastructure Monitoring · Logs · Metrics · Observability · OpenTelemetry · Open Source · Monitoring
 
-## Scope
+## SigNoz on APIs.io
 
-- **Type:** Index
+Everything profiled for SigNoz is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/signoz/](https://apis.io/providers/signoz/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (29)
 
-- APM
-- Alerting
-- Cloud Monitoring
-- Dashboards
-- Distributed Tracing
-- Infrastructure Monitoring
-- Logs
-- Metrics
-- Observability
-- OpenTelemetry
-- Open Source
+- [SigNoz Alerts API](https://apis.io/apis/signoz/signoz-alerts-api/) — The alerts API from SigNoz — 1 operation(s) for alerts.
+- [SigNoz Authdomains API](https://apis.io/apis/signoz/signoz-authdomains-api/) — The authdomains API from SigNoz — 2 operation(s) for authdomains.
+- [SigNoz Authz API](https://apis.io/apis/signoz/signoz-authz-api/) — The authz API from SigNoz — 2 operation(s) for authz.
+- [SigNoz Channels API](https://apis.io/apis/signoz/signoz-channels-api/) — The channels API from SigNoz — 4 operation(s) for channels.
+- [SigNoz Dashboard API](https://apis.io/apis/signoz/signoz-dashboard-api/) — The dashboard API from SigNoz — 3 operation(s) for dashboard.
+- [SigNoz Downtimeschedules API](https://apis.io/apis/signoz/signoz-downtimeschedules-api/) — The downtimeschedules API from SigNoz — 2 operation(s) for downtimeschedules.
+- [SigNoz Features API](https://apis.io/apis/signoz/signoz-features-api/) — The features API from SigNoz — 1 operation(s) for features.
+- [SigNoz Fields API](https://apis.io/apis/signoz/signoz-fields-api/) — The fields API from SigNoz — 2 operation(s) for fields.
+- [SigNoz Gateway API](https://apis.io/apis/signoz/signoz-gateway-api/) — The gateway API from SigNoz — 5 operation(s) for gateway.
+- [SigNoz Global API](https://apis.io/apis/signoz/signoz-global-api/) — The global API from SigNoz — 1 operation(s) for global.
+- [SigNoz Health API](https://apis.io/apis/signoz/signoz-health-api/) — The health API from SigNoz — 3 operation(s) for health.
+- [SigNoz Inframonitoring API](https://apis.io/apis/signoz/signoz-inframonitoring-api/) — The inframonitoring API from SigNoz — 2 operation(s) for inframonitoring.
+- [SigNoz Llmpricingrules API](https://apis.io/apis/signoz/signoz-llmpricingrules-api/) — The llmpricingrules API from SigNoz — 2 operation(s) for llmpricingrules.
+- [SigNoz Logs API](https://apis.io/apis/signoz/signoz-logs-api/) — The logs API from SigNoz — 2 operation(s) for logs.
+- [SigNoz Metrics API](https://apis.io/apis/signoz/signoz-metrics-api/) — The metrics API from SigNoz — 10 operation(s) for metrics.
+- [SigNoz Orgs API](https://apis.io/apis/signoz/signoz-orgs-api/) — The orgs API from SigNoz — 1 operation(s) for orgs.
+- [SigNoz Preferences API](https://apis.io/apis/signoz/signoz-preferences-api/) — The preferences API from SigNoz — 4 operation(s) for preferences.
+- [SigNoz Querier API](https://apis.io/apis/signoz/signoz-querier-api/) — The querier API from SigNoz — 2 operation(s) for querier.
+- [SigNoz Role API](https://apis.io/apis/signoz/signoz-role-api/) — The role API from SigNoz — 3 operation(s) for role.
+- [SigNoz Routepolicies API](https://apis.io/apis/signoz/signoz-routepolicies-api/) — The routepolicies API from SigNoz — 2 operation(s) for routepolicies.
+- [SigNoz Rules API](https://apis.io/apis/signoz/signoz-rules-api/) — The rules API from SigNoz — 9 operation(s) for rules.
+- [SigNoz Sessions API](https://apis.io/apis/signoz/signoz-sessions-api/) — The sessions API from SigNoz — 7 operation(s) for sessions.
+- [SigNoz Spanmapper API](https://apis.io/apis/signoz/signoz-spanmapper-api/) — The spanmapper API from SigNoz — 4 operation(s) for spanmapper.
+- [SigNoz Tracedetail API](https://apis.io/apis/signoz/signoz-tracedetail-api/) — The tracedetail API from SigNoz — 1 operation(s) for tracedetail.
+- [SigNoz Traces API](https://apis.io/apis/signoz/signoz-traces-api/) — The traces API from SigNoz — 1 operation(s) for traces.
+- [SigNoz Users API](https://apis.io/apis/signoz/signoz-users-api/) — The users API from SigNoz — 16 operation(s) for users.
+- [SigNoz Zeus API](https://apis.io/apis/signoz/signoz-zeus-api/) — The zeus API from SigNoz — 2 operation(s) for zeus.
+- [SigNoz Cloud Integration API](https://apis.io/apis/signoz/signoz-cloud-integration-api/) — The Cloud Integration API from SigNoz — 8 operation(s) for cloud integration.
+- [SigNoz Service Account API](https://apis.io/apis/signoz/signoz-service-account-api/) — The Service Account API from SigNoz — 7 operation(s) for service account.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-03-25
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### MCP servers (1)
 
-### SigNoz
+Model Context Protocol servers that expose the API to agents.
 
-The SigNoz REST API provides programmatic access to the SigNoz observability platform. The API enables management of alerts, dashboards, notification channels, cloud integrations, users, organizations, service accounts, and ingestion keys. It also exposes query endpoints for traces, logs, metrics, and infrastructure monitoring data. The API uses API key authentication via the SigNoz-Api-Key header.
+- [MCP Server](https://apis.io/servers/signoz/mcp-server/)
 
-- **Human URL:** [https://signoz.io](https://signoz.io)
-- **Base URL:** `https://{host}:{port}`
+#### Agent skills (11)
 
-#### Tags
+Agent skills built on the API.
 
-- APM
-- Alerting
-- Dashboards
-- Distributed Tracing
-- Logs
-- Metrics
-- Observability
-- OpenTelemetry
+- [signoz-creating-alerts](https://apis.io/agent-skills/signoz/signoz-creating-alerts/)
+- [signoz-creating-dashboards](https://apis.io/agent-skills/signoz/signoz-creating-dashboards/)
+- [signoz-explaining-alerts](https://apis.io/agent-skills/signoz/signoz-explaining-alerts/)
+- [signoz-explaining-dashboards](https://apis.io/agent-skills/signoz/signoz-explaining-dashboards/)
+- [signoz-generating-queries](https://apis.io/agent-skills/signoz/signoz-generating-queries/)
+- [signoz-investigating-alerts](https://apis.io/agent-skills/signoz/signoz-investigating-alerts/)
+- [signoz-managing-views](https://apis.io/agent-skills/signoz/signoz-managing-views/)
+- [signoz-mcp-setup](https://apis.io/agent-skills/signoz/signoz-mcp-setup/)
+- [signoz-modifying-dashboards](https://apis.io/agent-skills/signoz/signoz-modifying-dashboards/)
+- [signoz-searching-docs](https://apis.io/agent-skills/signoz/signoz-searching-docs/)
+- [signoz-writing-clickhouse-queries](https://apis.io/agent-skills/signoz/signoz-writing-clickhouse-queries/)
 
-#### Properties
+#### Agentic access (1)
 
-- [Documentation](https://signoz.io/docs/)
-- [API Reference](https://signoz.io/api-reference/)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/signoz/refs/heads/main/openapi/signoz-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [GitHub Repository](https://github.com/SigNoz/signoz)
-- [Pricing](https://signoz.io/pricing/)
-- [Getting Started](https://signoz.io/docs/introduction/)
-- [Changelog](https://signoz.io/changelog/)
-- [Rules](https://raw.githubusercontent.com/api-evangelist/signoz/refs/heads/main/rules/signoz-rules.yml)
-- [Vocabulary](https://raw.githubusercontent.com/api-evangelist/signoz/refs/heads/main/vocabulary/signoz-vocabulary.yml)
-- [Postman Collection](collections/signoz.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/signoz.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Which operations an agent can call, which act, and which need a human in the loop.
 
-## Common Properties
+- [Signoz Agentic Access](https://apis.io/agentic-access/signoz/signoz-agentic-access/)
 
-- [LinkedIn](https://www.linkedin.com/company/signozio)
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [SigNoz Alert](https://apis.io/schemas/signoz/signoz-alert/)
+- [SigNoz Dashboard](https://apis.io/schemas/signoz/signoz-dashboard/)
+- [SigNoz Ingestion Key](https://apis.io/schemas/signoz/signoz-ingestion-key/)
+
+#### JSON Structure (2)
+
+Data models expressed in JSON Structure.
+
+- [Signoz Alert Structure](https://apis.io/json-structure/signoz/signoz-alert-structure/)
+- [Signoz Dashboard Structure](https://apis.io/json-structure/signoz/signoz-dashboard-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Signoz Context](https://apis.io/jsonld/signoz/signoz-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [SigNoz Vocabulary](https://apis.io/vocabularies/signoz/signoz-vocabulary/)
+
+#### Examples (3)
+
+Example requests and responses.
+
+- [Signoz Create Alert Example](https://apis.io/examples/signoz/signoz-create-alert-example/)
+- [Signoz List Ingestion Keys Example](https://apis.io/examples/signoz/signoz-list-ingestion-keys-example/)
+- [Signoz Query Traces Example](https://apis.io/examples/signoz/signoz-query-traces-example/)
+
+#### Collections (59)
+
+Postman and Open Collection request collections.
+
+- [SigNoz](https://apis.io/collections/signoz/open-signoz/)
+- [SigNoz alerts API](https://apis.io/collections/signoz/open-signoz-alerts-api/)
+- [SigNoz alerts authdomains API](https://apis.io/collections/signoz/open-signoz-authdomains-api/)
+- [SigNoz alerts authz API](https://apis.io/collections/signoz/open-signoz-authz-api/)
+- [SigNoz alerts channels API](https://apis.io/collections/signoz/open-signoz-channels-api/)
+- [SigNoz alerts cloudintegration API](https://apis.io/collections/signoz/open-signoz-cloudintegration-api/)
+- [SigNoz alerts dashboard API](https://apis.io/collections/signoz/open-signoz-dashboard-api/)
+- [SigNoz alerts downtimeschedules API](https://apis.io/collections/signoz/open-signoz-downtimeschedules-api/)
+- [SigNoz alerts features API](https://apis.io/collections/signoz/open-signoz-features-api/)
+- [SigNoz alerts fields API](https://apis.io/collections/signoz/open-signoz-fields-api/)
+- [SigNoz alerts gateway API](https://apis.io/collections/signoz/open-signoz-gateway-api/)
+- [SigNoz alerts global API](https://apis.io/collections/signoz/open-signoz-global-api/)
+- [SigNoz alerts health API](https://apis.io/collections/signoz/open-signoz-health-api/)
+- [SigNoz alerts inframonitoring API](https://apis.io/collections/signoz/open-signoz-inframonitoring-api/)
+- [SigNoz alerts llmpricingrules API](https://apis.io/collections/signoz/open-signoz-llmpricingrules-api/)
+- [SigNoz alerts logs API](https://apis.io/collections/signoz/open-signoz-logs-api/)
+- [SigNoz alerts metrics API](https://apis.io/collections/signoz/open-signoz-metrics-api/)
+- [SigNoz alerts orgs API](https://apis.io/collections/signoz/open-signoz-orgs-api/)
+- [SigNoz alerts preferences API](https://apis.io/collections/signoz/open-signoz-preferences-api/)
+- [SigNoz alerts querier API](https://apis.io/collections/signoz/open-signoz-querier-api/)
+- [SigNoz alerts role API](https://apis.io/collections/signoz/open-signoz-role-api/)
+- [SigNoz alerts routepolicies API](https://apis.io/collections/signoz/open-signoz-routepolicies-api/)
+- [SigNoz alerts rules API](https://apis.io/collections/signoz/open-signoz-rules-api/)
+- [SigNoz alerts serviceaccount API](https://apis.io/collections/signoz/open-signoz-serviceaccount-api/)
+- [SigNoz alerts sessions API](https://apis.io/collections/signoz/open-signoz-sessions-api/)
+- …and 34 more published on APIs.io
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [SigNoz — jsonschema rules](https://apis.io/rules/signoz/signoz-jsonschema-spectral-rules/)
+- [SigNoz API Rules](https://apis.io/rules/signoz/signoz-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Signoz Authentication](https://apis.io/security/signoz/signoz-authentication/)
+- [Signoz Domain Security](https://apis.io/security/signoz/signoz-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Signoz Plans Pricing](https://apis.io/plans/signoz/signoz-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Signoz Rate Limits](https://apis.io/rate-limits/signoz/signoz-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Signoz Finops](https://apis.io/finops/signoz/signoz-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://signoz.io)
 - [Documentation](https://signoz.io/docs/)
-- [API Reference](https://signoz.io/api-reference/)
-- [GitHub Organization](https://github.com/SigNoz)
-- [Blog](https://signoz.io/blog/)
+- [API reference](https://signoz.io/api-reference/)
 - [Pricing](https://signoz.io/pricing/)
 - [Support](https://signoz.io/support/)
-- [Community](https://signoz.io/slack/)
-- [Enterprise](https://signoz.io/enterprise/)
 - [Changelog](https://signoz.io/changelog/)
-- [Status Page](https://status.signoz.io/)
-- [M C P Server](https://github.com/SigNoz/signoz-mcp-server)
-- [Agent Skill](https://github.com/SigNoz/agent-skills)
-- [L L Ms Txt](https://signoz.io/llms.txt)
+- [Blog](https://signoz.io/blog/)
+- [GitHub](https://github.com/SigNoz)
+- [Status](https://status.signoz.io/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 47.7** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 55.6 |
+| Contract governance | 27.3 |
+| Operational transparency | 52.6 |
+| Developer ergonomics | 55.2 |
+| Access clarity | 18.4 |
+
+**Agent readiness 31.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/signoz/](https://apis.io/providers/signoz/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SigNoz: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/signoz/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
