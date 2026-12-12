@@ -101,8 +101,8 @@ Everything profiled for SigNoz is published on APIs.io rather than in this repos
 - [SigNoz Traces API](https://apis.io/apis/signoz/signoz-traces-api/) — The traces API from SigNoz — 1 operation(s) for traces.
 - [SigNoz Users API](https://apis.io/apis/signoz/signoz-users-api/) — The users API from SigNoz — 16 operation(s) for users.
 - [SigNoz Zeus API](https://apis.io/apis/signoz/signoz-zeus-api/) — The zeus API from SigNoz — 2 operation(s) for zeus.
-- [SigNoz Cloud Integration API](https://apis.io/apis/signoz/signoz-cloud-integration-api/) — The Cloud Integration API from SigNoz — 8 operation(s) for cloud integration.
-- [SigNoz Service Account API](https://apis.io/apis/signoz/signoz-service-account-api/) — The Service Account API from SigNoz — 7 operation(s) for service account.
+- [SigNoz Cloud Integration API](https://apis.io/apis/signoz/signoz-cloud-integration-api/) — The Cloud Integration API from SigNoz, for cloud integration.
+- [SigNoz Service Account API](https://apis.io/apis/signoz/signoz-service-account-api/) — The Service Account API from SigNoz, for service account.
 
 ### Published properties
 
@@ -134,22 +134,45 @@ Agent skills built on the API.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Signoz Agentic Access](https://apis.io/agentic-access/signoz/signoz-agentic-access/)
+- [SigNoz Agentic Access](https://apis.io/agentic-access/signoz/signoz-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (90)
 
 The data models the API reads and writes.
 
 - [SigNoz Alert](https://apis.io/schemas/signoz/signoz-alert/)
-- [SigNoz Dashboard](https://apis.io/schemas/signoz/signoz-dashboard/)
-- [SigNoz Ingestion Key](https://apis.io/schemas/signoz/signoz-ingestion-key/)
+- [AlertmanagertypesChannel](https://apis.io/schemas/signoz/signoz-alertmanagertypes-channel/)
+- [AlertmanagertypesDeprecatedGettableAlert](https://apis.io/schemas/signoz/signoz-alertmanagertypes-deprecated-gettable-alert/)
+- [AlertmanagertypesGettableRoutePolicy](https://apis.io/schemas/signoz/signoz-alertmanagertypes-gettable-route-policy/)
+- [AlertmanagertypesPostableRoutePolicy](https://apis.io/schemas/signoz/signoz-alertmanagertypes-postable-route-policy/)
+- [AuthtypesGettableAuthDomain](https://apis.io/schemas/signoz/signoz-authtypes-gettable-auth-domain/)
+- [AuthtypesGettableObjects](https://apis.io/schemas/signoz/signoz-authtypes-gettable-objects/)
+- [AuthtypesGettableResources](https://apis.io/schemas/signoz/signoz-authtypes-gettable-resources/)
+- [AuthtypesGettableToken](https://apis.io/schemas/signoz/signoz-authtypes-gettable-token/)
+- [AuthtypesGettableTransaction](https://apis.io/schemas/signoz/signoz-authtypes-gettable-transaction/)
+- [AuthtypesPatchableObjects](https://apis.io/schemas/signoz/signoz-authtypes-patchable-objects/)
+- [AuthtypesPatchableRole](https://apis.io/schemas/signoz/signoz-authtypes-patchable-role/)
+- [AuthtypesPostableAuthDomain](https://apis.io/schemas/signoz/signoz-authtypes-postable-auth-domain/)
+- [AuthtypesPostableRole](https://apis.io/schemas/signoz/signoz-authtypes-postable-role/)
+- [AuthtypesRole](https://apis.io/schemas/signoz/signoz-authtypes-role/)
+- [AuthtypesSessionContext](https://apis.io/schemas/signoz/signoz-authtypes-session-context/)
+- [AuthtypesTransaction](https://apis.io/schemas/signoz/signoz-authtypes-transaction/)
+- [AuthtypesUpdateableAuthDomain](https://apis.io/schemas/signoz/signoz-authtypes-updateable-auth-domain/)
+- [AuthtypesUserWithRoles](https://apis.io/schemas/signoz/signoz-authtypes-user-with-roles/)
+- [CloudintegrationtypesAccount](https://apis.io/schemas/signoz/signoz-cloudintegrationtypes-account/)
+- [CloudintegrationtypesCredentials](https://apis.io/schemas/signoz/signoz-cloudintegrationtypes-credentials/)
+- [CloudintegrationtypesGettableAgentCheckIn](https://apis.io/schemas/signoz/signoz-cloudintegrationtypes-gettable-agent-check-in/)
+- [CloudintegrationtypesPostableAccount](https://apis.io/schemas/signoz/signoz-cloudintegrationtypes-postable-account/)
+- [CloudintegrationtypesPostableAgentCheckIn](https://apis.io/schemas/signoz/signoz-cloudintegrationtypes-postable-agent-check-in/)
+- [CloudintegrationtypesService](https://apis.io/schemas/signoz/signoz-cloudintegrationtypes-service/)
+- …and 65 more published on APIs.io
 
 #### JSON Structure (2)
 
 Data models expressed in JSON Structure.
 
-- [Signoz Alert Structure](https://apis.io/json-structure/signoz/signoz-alert-structure/)
-- [Signoz Dashboard Structure](https://apis.io/json-structure/signoz/signoz-dashboard-structure/)
+- [SigNoz Alert Structure](https://apis.io/json-structure/signoz/signoz-alert-structure/)
+- [SigNoz Dashboard Structure](https://apis.io/json-structure/signoz/signoz-dashboard-structure/)
 
 #### JSON-LD (1)
 
@@ -167,9 +190,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Signoz Create Alert Example](https://apis.io/examples/signoz/signoz-create-alert-example/)
-- [Signoz List Ingestion Keys Example](https://apis.io/examples/signoz/signoz-list-ingestion-keys-example/)
-- [Signoz Query Traces Example](https://apis.io/examples/signoz/signoz-query-traces-example/)
+- [SigNoz Create Alert Example](https://apis.io/examples/signoz/signoz-create-alert-example/)
+- [SigNoz List Ingestion Keys Example](https://apis.io/examples/signoz/signoz-list-ingestion-keys-example/)
+- [SigNoz Query Traces Example](https://apis.io/examples/signoz/signoz-query-traces-example/)
 
 #### Collections (59)
 
@@ -213,26 +236,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Signoz Authentication](https://apis.io/security/signoz/signoz-authentication/)
-- [Signoz Domain Security](https://apis.io/security/signoz/signoz-domain-security/)
+- [SigNoz Authentication](https://apis.io/security/signoz/signoz-authentication/)
+- [SigNoz Domain Security](https://apis.io/security/signoz/signoz-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Signoz Plans Pricing](https://apis.io/plans/signoz/signoz-plans-pricing/)
+- [SigNoz Plans Pricing](https://apis.io/plans/signoz/signoz-plans-pricing/)
+- [SigNoz Price Estimates](https://apis.io/plans/signoz/signoz-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Signoz Rate Limits](https://apis.io/rate-limits/signoz/signoz-rate-limits/)
+- [SigNoz Rate Limits](https://apis.io/rate-limits/signoz/signoz-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Signoz Finops](https://apis.io/finops/signoz/signoz-finops/)
+- [SigNoz Finops](https://apis.io/finops/signoz/signoz-finops/)
 
 ## Where to find this API
 
@@ -240,28 +264,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://signoz.io)
 - [Documentation](https://signoz.io/docs/)
+- [Getting started](https://signoz.io/docs/install/)
 - [API reference](https://signoz.io/api-reference/)
 - [Pricing](https://signoz.io/pricing/)
 - [Support](https://signoz.io/support/)
 - [Changelog](https://signoz.io/changelog/)
 - [Blog](https://signoz.io/blog/)
+- [Trust centre](https://trust.signoz.io/)
+- [Terms of service](https://signoz.io/legal/terms-of-service/)
+- [Privacy policy](https://signoz.io/legal/privacy/)
 - [GitHub](https://github.com/SigNoz)
 - [Status](https://status.signoz.io/)
 
 ## API Evangelist rating
 
-**Kin Score 47.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 54.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 55.6 |
+| Contract quality | 65.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 52.6 |
+| Operational transparency | 54.8 |
 | Developer ergonomics | 55.2 |
-| Access clarity | 18.4 |
+| Access clarity | 40.4 |
 
-**Agent readiness 31.8** — agent-ready
+**Agent readiness 31.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -286,6 +314,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
